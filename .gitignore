@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.build/
+dist/
+.buildozer/
+
+# ---- Entornos / tooling ----
+.venv/
+.env
+.env.*        # cualquier .env.local, .env.dev, etc.
+.conda/
+pip-wheel-metadata/
+
+# ---- Tests / lint caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# ---- AWS SAM ----
+.aws-sam/     # artefactos de build locales
+.aws-sam/build   # si tienes varios entornos
+.sam-cache/   # si lo usaras
+.aws/
+.aws/*        # nunca subas credenciales (~/.aws normalmente está fuera del repo, por si acaso)
+
+# ---- IDEs/OS ----
+.vscode/
+.idea/
+*.code-workspace
+Thumbs.db
+.DS_Store
+
+# ---- Docker (si generas) ----
+**/.dockerignore
+
+# ---- Logs ----
+*.log
+
+# ---- Otros opcionales del proyecto ----
+# event.json      # si NO quieres subir el evento de ejemplo
