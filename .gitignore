@@ -29,7 +29,8 @@ coverage.xml
 .sam-cache/   # si lo usaras
 .aws/
 .aws/*        # nunca subas credenciales (~/.aws normalmente está fuera del repo, por si acaso)
-
+.aws-sam/build/*
+*aws-sam/build/*
 # ---- IDEs/OS ----
 .vscode/
 .idea/
